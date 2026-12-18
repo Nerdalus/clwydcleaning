@@ -60,6 +60,7 @@ details p{margin:0 0 16px;color:var(--mute)}
 
 .band{background:var(--deep);color:#fff;padding:clamp(48px,7vw,80px) 0;text-align:center}
 .band p{color:#d3e3f2;margin:0 0 22px}
+.band .call{font:700 24px/1.2 "Barlow Condensed",sans-serif;color:#fff}.band .call a{color:var(--yel);text-decoration:none}
 
 footer{background:#04121f;color:#a9bccd;padding:32px 0;font-size:15px}
 footer .wrap{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between}
