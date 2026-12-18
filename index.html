@@ -234,7 +234,7 @@ fieldset input{min-height:0;width:20px;height:20px;accent-color:var(--yel)}
 <div>
 <h2>Get a free quote</h2>
 <p>Tell us what needs doing and where. We reply within one working day.</p>
-<p class="contact">Call <a href="tel:00000000000" id="tel">07000 000000</a><br>Email <a href="mailto:hello@clwydcleaning.co.uk">hello@clwydcleaning.co.uk</a></p>
+<p class="contact">Call <a href="tel:+447300650226" id="tel">07300 650226</a><br>Email <a href="mailto:quotes@clwydcleaning.co.uk">quotes@clwydcleaning.co.uk</a></p>
 </div>
 <form id="qf" novalidate>
 <label>Name<input id="qName" name="name" autocomplete="name" required></label>
@@ -285,8 +285,8 @@ const n=f.qName.value.trim(),em=f.qEmail.value.trim();
 if(!n||!em){msg.textContent='Please add your name and email.';return}
 const svc=[...f.querySelectorAll('fieldset input:checked')].map(c=>c.value).join(', ')||'Not specified';
 const body=`Name: ${n}\nPhone: ${f.qPhone.value}\nEmail: ${em}\nPostcode: ${f.qPc.value}\nServices: ${svc}\n\n${f.qMsg.value}`;
-location.href='mailto:hello@clwydcleaning.co.uk?subject='+encodeURIComponent('Quote request: '+(f.qPc.value||n))+'&body='+encodeURIComponent(body);
-msg.textContent='Your email app should open with the request ready to send. If not, email hello@clwydcleaning.co.uk.';
+location.href='mailto:quotes@clwydcleaning.co.uk?subject='+encodeURIComponent('Quote request: '+(f.qPc.value||n))+'&body='+encodeURIComponent(body);
+msg.textContent='Your email app should open with the request ready to send. If not, email quotes@clwydcleaning.co.uk.';
 });
 }
 </script>
