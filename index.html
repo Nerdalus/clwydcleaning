@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clwyd Cleaning</title>
+<meta name="claude:search" content="Website for an exterior cleaning business covering pressure washing, softwashing, gutters, windows, conservatory roofs, solar panels, driveway sealing and fence staining. Visitors drag a before and after slider on an illustrated house, browse services, open a page for each service, check areas covered and send a quote request. Deep blue and yellow trade style, like a sign-written van.">
+<meta name="description" content="Exterior cleaning in Wrexham and across Clwyd: pressure washing, softwashing, gutter, window, conservatory roof and solar panel cleaning, driveway sealing and painting, fence cleaning and staining. Free quotes.">
+<link rel="canonical" href="https://clwydcleaning.co.uk/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#071a2b);--ink:light-dark(#0c1a26,#e9f1f8);--blue:#0b3c66;--deep:light-dark(#0b3c66,#04121f);--soft:light-dark(#eaf3fb,#0d2a44);--yel:#ffd23f;--mute:light-dark(#4a5b6b,#a9bccd);--line:light-dark(#d5e2ee,#1d3d5c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Condensed",Impact,sans-serif;line-height:1.05;margin:0 0 .4em;font-weight:800}
+h2{font-size:clamp(34px,5vw,52px)}h3{font-size:26px;font-weight:700}
+a{color:inherit}.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:6px;font-weight:600;text-decoration:none;border:2px solid transparent;cursor:pointer;font-size:16px}
+.btn.y{background:var(--yel);color:#0c1a26}.btn.o{border-color:currentColor}
+:focus-visible{outline:3px solid var(--yel);outline-offset:2px}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:var(--blue);color:#fff;position:sticky;top:0;z-index:5}
+header .wrap{display:flex;align-items:center;gap:16px;min-height:64px;flex-wrap:wrap}
+.logo{font:800 26px/1 "Barlow Condensed",sans-serif;text-decoration:none;display:flex;align-items:center;gap:8px}
+.logo b{color:var(--yel)}
+nav{display:flex;gap:4px 20px;margin-left:auto;flex-wrap:wrap}
+nav a{text-decoration:none;font-weight:500;padding:10px 0}
+nav a:hover{color:var(--yel)}
+@media(max-width:760px){nav a:not(.btn){display:none}}
+</style>
+<header>
+<div class="wrap">
+<a class="logo" href="#top"><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><path d="M14 2c5 7 9 11 9 16a9 9 0 0 1-18 0c0-5 4-9 9-16z" fill="#ffd23f"/><path d="M10 18a4 4 0 0 0 4 4" stroke="#0b3c66" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg>Clwyd <b>Cleaning</b></a>
+<nav><a href="#services">Services</a><a href="#how">How it works</a><a href="#areas">Areas</a><a href="#faq">FAQ</a><a class="btn y" href="#quote">Free quote</a></nav>
+</div>
+</header>
+
+<style>
+.hero{background:var(--deep);color:#fff;padding:clamp(32px,6vw,72px) 0 clamp(40px,6vw,80px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,4vw,56px);align-items:center}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+.hero h1{font-size:clamp(44px,6.4vw,76px);text-transform:uppercase}
+.hero h1 span{color:var(--yel)}
+.hero p{font-size:18px;color:#d3e3f2;max-width:34em}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin:24px 0 18px}
+.tick{color:#d3e3f2;font-size:15px;margin:0}
+.ba{position:relative;border-radius:10px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.35);background:#bfe2f7}
+.ba svg{display:block;width:100%;height:auto}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.ba .bar{position:absolute;top:0;bottom:0;width:4px;background:var(--yel);left:50%;transform:translateX(-2px);pointer-events:none}
+.ba .knob{position:absolute;top:50%;left:50%;width:44px;height:44px;border-radius:50%;background:var(--yel);transform:translate(-50%,-50%);pointer-events:none;display:grid;place-items:center;color:#0c1a26;font-weight:800}
+.ba .tag{position:absolute;top:12px;padding:4px 10px;border-radius:4px;font:700 15px "Barlow Condensed",sans-serif;background:rgba(12,26,38,.8);color:#fff;pointer-events:none}
+.ba input:focus-visible~.knob{outline:3px solid #fff;outline-offset:3px}
+.cap{font-size:14px;color:#a9c4dc;margin:10px 0 0}
+</style>
+<section class="hero" id="top">
+<div class="wrap">
+<div>
+<h1>Exterior cleaning across <span>Clwyd</span></h1>
+<p>Pressure washing, softwashing, gutters, windows, conservatory roofs, solar panels, driveways and fences. Based in Wrexham and covering Flintshire, Denbighshire and the North Wales coast.</p>
+<div class="cta"><a class="btn y" href="#quote">Get a free quote</a><a class="btn o" href="#services">See services</a></div>
+<p class="tick">Free quotes. Local, owner-run. Your property left tidy.</p>
+</div>
+<div>
+<div class="ba" id="ba">
+<svg viewBox="0 0 640 420" role="img" aria-label="Illustrated house with driveway, fence and gutters, half grimy and half freshly cleaned">
+<defs>
+<clipPath id="dirtClip"><rect id="dirtRect" x="0" y="0" width="320" height="420"/></clipPath>
+<pattern id="block" width="28" height="14" patternUnits="userSpaceOnUse"><rect width="28" height="14" fill="#c9b7a2"/><path d="M0 13.5h28M14 0v7M0 7h28M0 7v7" stroke="#a8927a" stroke-width="1.2"/></pattern>
+<pattern id="grime" width="40" height="40" patternUnits="userSpaceOnUse"><rect width="40" height="40" fill="#4c4a2c" opacity=".55"/><circle cx="8" cy="10" r="5" fill="#2f3a1c" opacity=".6"/><circle cx="28" cy="26" r="7" fill="#3c4622" opacity=".55"/><circle cx="30" cy="6" r="3" fill="#1f2614" opacity=".6"/></pattern>
+</defs>
+<rect width="640" height="420" fill="#bfe2f7"/>
+<circle cx="560" cy="70" r="34" fill="#ffe27a"/>
+<path d="M0 250 Q160 210 320 240 T640 230 V420 H0z" fill="#7fbf6a"/>
+<rect x="120" y="150" width="300" height="160" fill="#f4efe6"/>
+<path d="M100 155 L270 60 L440 155z" fill="#3e4e5e"/>
+<path d="M118 150 h304" stroke="#e9ecef" stroke-width="10"/>
+<rect x="404" y="150" width="8" height="160" fill="#e9ecef"/>
+<rect x="150" y="185" width="70" height="56" fill="#9fd3f2" stroke="#fff" stroke-width="6"/>
+<rect x="320" y="185" width="70" height="56" fill="#9fd3f2" stroke="#fff" stroke-width="6"/>
+<path d="M156 190 l20 0 -16 22z M326 190 l20 0 -16 22z" fill="#fff" opacity=".7"/>
+<rect x="243" y="215" width="54" height="95" fill="#0b3c66"/>
+<circle cx="286" cy="262" r="3.5" fill="#ffd23f"/>
+<path d="M200 310 L340 310 L420 420 L80 420z" fill="url(#block)"/>
+<g>
+<rect x="440" y="250" width="200" height="8" fill="#a06a3c"/><rect x="440" y="282" width="200" height="8" fill="#a06a3c"/>
+<g fill="#b97a44">
+<rect x="450" y="230" width="16" height="80"/><rect x="474" y="230" width="16" height="80"/><rect x="498" y="230" width="16" height="80"/><rect x="522" y="230" width="16" height="80"/><rect x="546" y="230" width="16" height="80"/><rect x="570" y="230" width="16" height="80"/><rect x="594" y="230" width="16" height="80"/><rect x="618" y="230" width="16" height="80"/>
+<rect x="0" y="230" width="16" height="80"/><rect x="24" y="230" width="16" height="80"/><rect x="48" y="230" width="16" height="80"/><rect x="72" y="230" width="16" height="80"/>
+</g>
+</g>
+<g clip-path="url(#dirtClip)">
+<path d="M100 155 L270 60 L440 155z" fill="#2f3a1c" opacity=".55"/>
+<g fill="#5c7a2a"><ellipse cx="170" cy="128" rx="18" ry="7"/><ellipse cx="230" cy="100" rx="14" ry="6"/><ellipse cx="200" cy="140" rx="10" ry="5"/></g>
+<path d="M118 150 h304" stroke="#6b6a48" stroke-width="10"/>
+<g fill="#4f5a30"><ellipse cx="140" cy="146" rx="9" ry="6"/><ellipse cx="190" cy="145" rx="6" ry="5"/></g>
+<path d="M135 160 v60 M165 158 v80 M205 158 v50 M250 158 v40 M300 158 v55" stroke="#6b7a3a" stroke-width="7" opacity=".45" stroke-linecap="round"/>
+<rect x="120" y="150" width="300" height="160" fill="#8a8a5a" opacity=".22"/>
+<rect x="150" y="185" width="70" height="56" fill="#7c8a8f" opacity=".55"/>
+<path d="M200 310 L340 310 L420 420 L80 420z" fill="url(#grime)"/>
+<rect x="0" y="230" width="92" height="80" fill="#3a2e20" opacity=".55"/>
+<g fill="#5e7a30" opacity=".8"><circle cx="20" cy="300" r="6"/><circle cx="60" cy="290" r="5"/></g>
+</g>
+</svg>
+<span class="tag" style="left:12px">Before</span><span class="tag" style="right:12px">After</span>
+<div class="bar" id="bar"></div><div class="knob" id="knob" aria-hidden="true">&#8596;</div>
+<input type="range" id="baRange" min="0" max="100" value="50" aria-label="Drag to compare before and after cleaning">
+</div>
+<p class="cap">Drag the handle to see the difference. Illustration only; real job photos to follow.</p>
+</div>
+</div>
+</section>
+
+<style>
+.services{padding:clamp(56px,8vw,96px) 0;background:var(--bg)}
+.lede{color:var(--mute);font-size:18px;max-width:40em;margin:0 0 36px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,max(270px,calc((100% - 36px)/3))),1fr));gap:18px}
+.card{background:var(--soft);border-radius:10px;padding:24px;display:flex;flex-direction:column;position:relative}
+.card h3 a{text-decoration:none}.card h3 a::after{content:"";position:absolute;inset:0}
+.card:hover h3{text-decoration:underline}
+.more{margin-top:auto;padding-top:12px;font-weight:600;color:var(--blue)}:root[data-theme=dark] .more,.card.hi .more{color:var(--yel)}
+.card svg{width:48px;height:48px;margin-bottom:12px}
+.card p{margin:0;color:var(--mute)}
+.card.hi{background:var(--blue);color:#fff}.card.hi p{color:#d3e3f2}
+</style>
+<section class="services" id="services">
+<div class="wrap">
+<h2>What we clean</h2>
+<p class="lede">Every job is quoted on site or from photos, with the right method for the surface. High pressure where it is safe, low-pressure softwashing where it is not.</p>
+<div class="grid" id="svcGrid">
+<article class="card hi"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 30h16l4-6h8" stroke="#ffd23f" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M34 24l10-6M34 24l10 0M34 24l10 6" stroke="#9fd3f2" stroke-width="3" stroke-linecap="round"/><rect x="4" y="32" width="14" height="10" rx="2" fill="#ffd23f"/></svg><h3><a href="pressure-washing.html">Pressure washing</a></h3><p>Driveways, patios, paths, steps and walls. Block paving, concrete, slabs and natural stone brought back from moss, weeds, algae and ground-in dirt.</p><span class="more">More on pressure washing</span></article>
+<article class="card"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M4 26L24 8l20 18" stroke="#0b3c66" stroke-width="4" fill="none" stroke-linejoin="round"/><path d="M14 30c0 4 2 6 4 6s4-2 4-6l-4-6z M28 30c0 4 2 6 4 6s4-2 4-6l-4-6z" fill="#3a8fd0"/></svg><h3><a href="softwashing.html">Softwashing</a></h3><p>Low-pressure cleaning with specialist solutions for render, roofs, cladding, fascias and soffits. Kills algae and lichen at the root without damaging the surface.</p><span class="more">More on softwashing</span></article>
+<article class="card"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M4 14h40v8a6 6 0 0 1-6 6H10a6 6 0 0 1-6-6z" fill="#0b3c66"/><path d="M36 28v16" stroke="#0b3c66" stroke-width="5"/><path d="M10 18h28" stroke="#ffd23f" stroke-width="3"/></svg><h3><a href="gutter-cleaning.html">Gutter cleaning</a></h3><p>Gutters cleared, downpipes checked and debris bagged and taken away. Gutter fronts, fascias and soffits cleaned on request.</p><span class="more">More on gutter cleaning</span></article>
+<article class="card"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="8" y="6" width="32" height="36" rx="2" fill="#9fd3f2" stroke="#0b3c66" stroke-width="4"/><path d="M24 6v36M8 24h32" stroke="#0b3c66" stroke-width="4"/><path d="M13 12l6 0-5 7z" fill="#fff"/></svg><h3><a href="window-cleaning.html">Window cleaning</a></h3><p>Windows, frames and sills cleaned to a streak-free finish. One-off cleans or a regular round.</p><span class="more">More on window cleaning</span></article>
+<article class="card"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 22L24 8l18 14z" fill="#9fd3f2" stroke="#0b3c66" stroke-width="3" stroke-linejoin="round"/><path d="M15 15v7M24 8v14M33 15v7" stroke="#0b3c66" stroke-width="2.5"/><rect x="8" y="22" width="32" height="20" fill="none" stroke="#0b3c66" stroke-width="3"/><path d="M19 22v20M29 22v20" stroke="#0b3c66" stroke-width="3"/></svg><h3><a href="conservatory-roof-cleaning.html">Conservatory roof cleaning</a></h3><p>Glass and polycarbonate roofs cleared of moss and green build-up with soft brushes and low pressure, along with glazing bars and roof gutters.</p><span class="more">More on conservatory roofs</span></article>
+<article class="card"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="38" cy="10" r="6" fill="#ffd23f"/><path d="M4 40L12 18h26l-6 22z" fill="#9fd3f2" stroke="#0b3c66" stroke-width="2.5" stroke-linejoin="round"/><path d="M8 29h28M18 18l-4 22M28 18l-3 22" stroke="#0b3c66" stroke-width="2"/></svg><h3><a href="solar-panel-cleaning.html">Solar panel cleaning</a></h3><p>Dirt, bird droppings and moss cleared from roof-mounted panels with soft brushes and low pressure, so more light reaches the cells.</p><span class="more">More on solar panels</span></article>
+<article class="card"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M4 40L16 10h16l12 30z" fill="#6b6f74"/><path d="M24 14v6M24 26v6M24 36v4" stroke="#ffd23f" stroke-width="3"/><path d="M4 40h40" stroke="#0b3c66" stroke-width="4"/></svg><h3><a href="driveway-sealing.html">Driveway sealing</a></h3><p>After a deep clean and re-sanding, a protective sealer locks joints, deepens colour and helps keep weeds and staining at bay.</p><span class="more">More on driveway sealing</span></article>
+<article class="card"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="8" width="24" height="12" rx="3" fill="#0b3c66"/><path d="M30 14h6v10H20v8" stroke="#0b3c66" stroke-width="4" fill="none"/><rect x="16" y="32" width="8" height="12" rx="2" fill="#ffd23f"/></svg><h3><a href="driveway-painting.html">Driveway painting</a></h3><p>Faded tarmac and concrete restored with a hard-wearing coating, giving a tired driveway an even, fresh colour again.</p><span class="more">More on driveway painting</span></article>
+<article class="card"><svg viewBox="0 0 48 48" aria-hidden="true"><g fill="#b97a44"><path d="M6 14l4-6 4 6v28H6z"/><path d="M20 14l4-6 4 6v28h-8z"/><path d="M34 14l4-6 4 6v28h-8z"/></g><path d="M2 20h44M2 34h44" stroke="#8a5530" stroke-width="4"/></svg><h3><a href="fence-cleaning-staining.html">Fence cleaning and staining</a></h3><p>Green and grey timber cleaned back, left to dry, then treated with a stain or preserver in the colour you choose.</p><span class="more">More on fence staining</span></article>
+</div>
+</div>
+</section>
+
+<style>
+.how{background:var(--yel);color:#0c1a26;padding:clamp(56px,8vw,96px) 0}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:28px;margin-top:28px}
+.step{border-top:4px solid #0c1a26;padding-top:16px}
+.step .n{font:800 56px/1 "Barlow Condensed",sans-serif;color:var(--blue)}
+.step p{margin:0}
+</style>
+<section class="how" id="how">
+<div class="wrap">
+<h2>How it works</h2>
+<div class="steps">
+<div class="step"><div class="n">1</div><h3>Tell us about the job</h3><p>Send the quote form or call. Photos help us price quickly.</p></div>
+<div class="step"><div class="n">2</div><h3>Get a fixed quote</h3><p>A clear price with no obligation, and a date that suits you.</p></div>
+<div class="step"><div class="n">3</div><h3>We do the work</h3><p>Surfaces protected, the job done properly and everything left tidy.</p></div>
+</div>
+</div>
+</section>
+
+<style>
+.areas{padding:clamp(56px,8vw,96px) 0;background:var(--soft)}
+.areas .wrap{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(24px,4vw,56px)}
+@media(max-width:860px){.areas .wrap{grid-template-columns:minmax(0,1fr)}}
+.areas p{color:var(--mute);margin:0 0 12px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;align-content:flex-start}
+.chips span{background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-weight:500}
+.chips span.base{background:var(--blue);color:#fff;border-color:var(--blue)}
+</style>
+<section class="areas" id="areas">
+<div class="wrap">
+<div>
+<h2>Areas we cover</h2>
+<p>Based in Wrexham, working across Wrexham County Borough, Flintshire, Denbighshire and the coast towards Colwyn Bay.</p>
+<p>Not sure if you are in our patch? Send your postcode and we will tell you.</p>
+</div>
+<div class="chips">
+<span class="base">Wrexham</span><span>Gresford</span><span>Rossett</span><span>Holt</span><span>Llay</span><span>Ruabon</span><span>Chirk</span><span>Coedpoeth</span><span>Llangollen</span><span>Mold</span><span>Buckley</span><span>Connah's Quay</span><span>Flint</span><span>Holywell</span><span>Hawarden</span><span>Ruthin</span><span>Denbigh</span><span>St Asaph</span><span>Rhyl</span><span>Prestatyn</span><span>Abergele</span><span>Colwyn Bay</span>
+</div>
+</div>
+</section>
+
+<style>
+.faq{padding:clamp(56px,8vw,96px) 0}
+.faq .wrap{max-width:860px}
+details{border-bottom:1px solid var(--line);padding:6px 0}
+summary{cursor:pointer;font-weight:600;font-size:18px;padding:14px 0;min-height:44px;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::after{content:"+";font:700 26px/1 "Barlow Condensed",sans-serif;color:var(--blue)}
+:root[data-theme=dark] summary::after{color:var(--yel)}
+details[open] summary::after{content:"\2212"}
+details p{margin:0 0 16px;color:var(--mute)}
+</style>
+<section class="faq" id="faq">
+<div class="wrap">
+<h2>Questions</h2>
+<details><summary>What is the difference between pressure washing and softwashing?</summary><p>Pressure washing uses high-pressure water to lift dirt from hard surfaces like block paving and concrete. Softwashing uses low pressure and a cleaning solution, so it is safe on render, roofs and painted surfaces that high pressure could damage.</p></details>
+<details><summary>Do I need to be home?</summary><p>Not usually. As long as we can reach the area and an outside tap, most jobs can be done while you are out. We will agree the details when we book.</p></details>
+<details><summary>How often should gutters be cleaned?</summary><p>Once a year suits most homes, ideally after the leaves have dropped in autumn. Homes near trees may need it twice a year.</p></details>
+<details><summary>How long before I can use my driveway after sealing?</summary><p>It depends on the sealer and the weather. We will give you a time on the day, and we only seal when the forecast is dry.</p></details>
+<details><summary>How do you price jobs?</summary><p>By the size of the area, its condition and the method needed. Send photos with your quote request and we can usually give a price without a visit.</p></details>
+</div>
+</section>
+
+<style>
+.quote{background:var(--deep);color:#fff;padding:clamp(56px,8vw,96px) 0}
+.quote .wrap{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(24px,4vw,56px)}
+@media(max-width:860px){.quote .wrap{grid-template-columns:minmax(0,1fr)}}
+.quote p{color:#d3e3f2}
+.contact{font:700 26px/1.3 "Barlow Condensed",sans-serif;margin:20px 0 0}
+.contact a{text-decoration:none;color:var(--yel)}
+form{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;background:rgba(255,255,255,.06);padding:clamp(18px,3vw,28px);border-radius:10px}
+@media(max-width:560px){form{grid-template-columns:minmax(0,1fr)}}
+label{display:flex;flex-direction:column;gap:6px;font-weight:500;font-size:15px}
+.full{grid-column:1/-1}
+input,textarea{font:16px Inter,sans-serif;padding:12px;border-radius:6px;border:1px solid #3d6a91;background:#fff;color:#0c1a26;min-height:46px}
+textarea{min-height:110px;resize:vertical}
+fieldset{border:0;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px}
+legend{font-weight:500;font-size:15px;margin-bottom:8px}
+fieldset label{flex-direction:row;align-items:center;gap:8px;background:rgba(255,255,255,.1);padding:8px 12px;border-radius:6px;min-height:44px;cursor:pointer}
+fieldset input{min-height:0;width:20px;height:20px;accent-color:var(--yel)}
+#formMsg{margin:0;color:var(--yel);font-weight:600}
+</style>
+<section class="quote" id="quote">
+<div class="wrap">
+<div>
+<h2>Get a free quote</h2>
+<p>Tell us what needs doing and where. We reply within one working day.</p>
+<p class="contact">Call <a href="tel:00000000000" id="tel">07000 000000</a><br>Email <a href="mailto:hello@clwydcleaning.co.uk">hello@clwydcleaning.co.uk</a></p>
+</div>
+<form id="qf" novalidate>
+<label>Name<input id="qName" name="name" autocomplete="name" required></label>
+<label>Phone<input id="qPhone" name="phone" type="tel" autocomplete="tel"></label>
+<label>Email<input id="qEmail" name="email" type="email" autocomplete="email" required></label>
+<label>Postcode<input id="qPc" name="postcode" autocomplete="postal-code"></label>
+<fieldset class="full"><legend>Services needed</legend>
+<label><input type="checkbox" id="s1" value="Pressure washing">Pressure washing</label>
+<label><input type="checkbox" id="s2" value="Softwashing">Softwashing</label>
+<label><input type="checkbox" id="s3" value="Gutter cleaning">Gutters</label>
+<label><input type="checkbox" id="s4" value="Window cleaning">Windows</label>
+<label><input type="checkbox" id="s8" value="Conservatory roof cleaning">Conservatory roofs</label>
+<label><input type="checkbox" id="s9" value="Solar panel cleaning">Solar panels</label>
+<label><input type="checkbox" id="s5" value="Driveway sealing">Driveway sealing</label>
+<label><input type="checkbox" id="s6" value="Driveway painting">Driveway painting</label>
+<label><input type="checkbox" id="s7" value="Fence cleaning and staining">Fences</label>
+</fieldset>
+<label class="full">About the job<textarea id="qMsg" name="message" placeholder="Rough size, surface type, anything we should know"></textarea></label>
+<div class="full" style="display:flex;gap:16px;align-items:center;flex-wrap:wrap"><button class="btn y" type="submit">Send quote request</button><p id="formMsg" role="status"></p></div>
+</form>
+</div>
+</section>
+
+<style>
+footer{background:#04121f;color:#a9bccd;padding:32px 0;font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between}
+footer p{margin:0}
+.fl{display:flex;flex-wrap:wrap;gap:4px 18px;width:100%}.fl a{text-decoration:none;padding:6px 0}.fl a:hover{color:var(--yel)}
+</style>
+<footer>
+<div class="wrap">
+<p><strong style="color:#fff">Clwyd Cleaning</strong>, exterior cleaning based in Wrexham.</p>
+<p>&copy; <span id="yr">2026</span> Clwyd Cleaning</p>
+<p class="fl"><a href="pressure-washing.html">Pressure washing</a><a href="softwashing.html">Softwashing</a><a href="gutter-cleaning.html">Gutter cleaning</a><a href="window-cleaning.html">Window cleaning</a><a href="conservatory-roof-cleaning.html">Conservatory roof cleaning</a><a href="solar-panel-cleaning.html">Solar panel cleaning</a><a href="driveway-sealing.html">Driveway sealing</a><a href="driveway-painting.html">Driveway painting</a><a href="fence-cleaning-staining.html">Fence cleaning and staining</a></p>
+</div>
+</footer>
+
+<script>
+{
+const r=document.getElementById('baRange'),rect=document.getElementById('dirtRect'),bar=document.getElementById('bar'),knob=document.getElementById('knob');
+const set=v=>{rect.setAttribute('width',640*v/100);bar.style.left=v+'%';knob.style.left=v+'%'};
+r.addEventListener('input',()=>set(+r.value));set(+r.value);
+document.getElementById('yr').textContent=new Date().getFullYear();
+const f=document.getElementById('qf'),msg=document.getElementById('formMsg');
+f.addEventListener('submit',e=>{
+e.preventDefault();
+const n=f.qName.value.trim(),em=f.qEmail.value.trim();
+if(!n||!em){msg.textContent='Please add your name and email.';return}
+const svc=[...f.querySelectorAll('fieldset input:checked')].map(c=>c.value).join(', ')||'Not specified';
+const body=`Name: ${n}\nPhone: ${f.qPhone.value}\nEmail: ${em}\nPostcode: ${f.qPc.value}\nServices: ${svc}\n\n${f.qMsg.value}`;
+location.href='mailto:hello@clwydcleaning.co.uk?subject='+encodeURIComponent('Quote request: '+(f.qPc.value||n))+'&body='+encodeURIComponent(body);
+msg.textContent='Your email app should open with the request ready to send. If not, email hello@clwydcleaning.co.uk.';
+});
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
