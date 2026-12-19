@@ -29,6 +29,7 @@ header nav a:hover{color:var(--yel)}
 .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
 .badge{display:grid;place-items:center;aspect-ratio:1;border-radius:50%;background:rgba(255,255,255,.07);border:3px solid var(--yel);max-width:340px;width:100%;justify-self:center}
 .badge svg{width:56%;height:auto}
+.photo img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:10px;border:3px solid var(--yel)}
 
 .body{padding:clamp(56px,8vw,96px) 0}
 .two{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,5vw,72px)}
