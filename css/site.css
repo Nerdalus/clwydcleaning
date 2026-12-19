@@ -37,6 +37,12 @@ header nav a:hover{color:var(--yel)}
 .chips{display:flex;flex-wrap:wrap;gap:10px}
 .chips span{background:var(--soft);border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-weight:500}
 
+.deep{background:var(--soft);padding:clamp(56px,8vw,96px) 0}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:clamp(28px,4vw,56px)}
+.deep h2{font-size:clamp(28px,3.6vw,38px)}
+.deep p{font-size:17px;margin:0 0 1em;max-width:40em}
+.deep a{color:var(--blue);font-weight:600}:root[data-theme=dark] .deep a{color:var(--yel)}
+
 .how{background:var(--yel);color:#0c1a26;padding:clamp(56px,8vw,96px) 0}
 .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:28px;margin-top:28px}
 .step{border-top:4px solid #0c1a26;padding-top:16px}
